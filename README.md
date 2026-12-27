@@ -33,7 +33,7 @@ Buka ulang halamannya setelah menaruh foto. Nama lama `foto.jpg` tetap didukung 
   - `--rot` dan `--delay` pada `.heart-photo__frame--left` / `--right` — kemiringan dan jeda munculnya tiap foto.
 - **Isi surat** — aturan `.letter-memory` serta `--1`, `--2`, `--3` pada `styles.css`:
   - `--mem-op` — kepekatan bayangan (default `0.2`, `0.18`, `0.19`).
-  - `--rot`, `--delay` — kemiringan dan jeda muncul; posisi kiri/kanan diatur lewat `top`/`right`/`left`/`bottom` dan `width`. Surat2 (`.letter-memory--2`) ditempatkan di tengah kertas dan tidak pakai mask, sehingga seluruh gambarnya terlihat.
+  - `--rot`, `--delay` — kemiringan dan jeda muncul; posisi kiri/kanan diatur lewat `top`/`right`/`left`/`bottom` dan `width`.
 
 ## Musik
 
