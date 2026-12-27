@@ -1109,7 +1109,6 @@ body[data-scene="letter"] .letter-memory.is-ready {
   top: 34%;
   left: 50%;
   width: 76%;
-  aspect-ratio: 1 / 1;
   transform: translateX(-50%) rotate(var(--rot, 0deg));
   -webkit-mask-image: none;
   mask-image: none;
