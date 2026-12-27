@@ -1,6 +1,4 @@
-/* =========================================================
-   For youu, my love — a love letter in bloom
-   ========================================================= */
+
 
 :root {
   --ivory: #fbf3ed;
@@ -75,7 +73,7 @@ body {
   border: 0;
 }
 
-/* ---------- fixed background layers ---------- */
+
 
 .backdrop {
   position: fixed;
@@ -119,7 +117,7 @@ body {
   transform: scaleX(-1);
 }
 
-/* ---------- ambient drifting flowers & hearts ---------- */
+
 
 .ambient {
   position: fixed;
@@ -173,7 +171,7 @@ body {
   }
 }
 
-/* ---------- stationery frame ---------- */
+
 
 .frame {
   position: fixed;
@@ -190,7 +188,7 @@ body {
   border: 1px solid rgba(194, 154, 94, 0.26);
 }
 
-/* ---------- page shell ---------- */
+
 
 .page {
   position: relative;
@@ -201,7 +199,7 @@ body {
   padding: clamp(26px, 4.4vh, 46px) clamp(24px, 5.4vw, 76px) clamp(20px, 3.4vh, 34px);
 }
 
-/* ---------- top bar ---------- */
+
 
 .topbar {
   display: flex;
@@ -240,7 +238,7 @@ body {
   color: var(--muted);
 }
 
-/* ---------- music toggle (appears in the top bar once the letter opens) ---------- */
+
 
 .music-btn {
   position: relative;
@@ -376,7 +374,7 @@ body[data-scene="letter"] .music-btn:not([hidden]) {
   filter: brightness(0.97);
 }
 
-/* ---------- hero ---------- */
+
 
 .hero {
   flex: 1;
@@ -457,7 +455,7 @@ body[data-scene="letter"] .music-btn:not([hidden]) {
   text-wrap: pretty;
 }
 
-/* keep the hero copy above the flanking photos if their soft edges come close */
+
 .script-intro,
 .headline,
 .divider,
@@ -467,7 +465,7 @@ body[data-scene="letter"] .music-btn:not([hidden]) {
   z-index: 2;
 }
 
-/* ---------- heart stage ---------- */
+
 
 .heart-stage {
   position: relative;
@@ -515,8 +513,7 @@ body[data-scene="letter"] .music-btn:not([hidden]) {
   border: 1px solid rgba(182, 108, 120, 0.2);
 }
 
-/* two soft portrait photos flanking the heart:
-   assets/foto1.* sits to the left of the button, assets/foto2.* to the right */
+
 .heart-photo {
   --photo-w: clamp(220px, min(26vw, 38vh), 380px);
   --photo-ratio: 4 / 5;
@@ -572,7 +569,7 @@ body[data-scene="letter"] .music-btn:not([hidden]) {
   will-change: transform;
 }
 
-/* rosy wash so the photos melt into the paper */
+
 .heart-photo__frame::after {
   content: "";
   position: absolute;
@@ -604,7 +601,7 @@ body[data-scene="letter"] .music-btn:not([hidden]) {
   }
 }
 
-/* slow breathing zoom while a photo is on show */
+
 @keyframes photoDrift {
   from {
     transform: scale(calc(var(--photo-zoom) * 1.02));
@@ -690,7 +687,7 @@ body[data-scene="letter"] .music-btn:not([hidden]) {
   }
 }
 
-/* ---------- hint + love note ---------- */
+
 
 .hint {
   display: flex;
@@ -714,7 +711,7 @@ body[data-scene="letter"] .music-btn:not([hidden]) {
   background: rgba(160, 110, 110, 0.4);
 }
 
-/* ---------- scene switching ---------- */
+
 
 .hero.is-leaving {
   animation: heroOut 380ms cubic-bezier(0.5, 0, 0.82, 0.35) forwards;
@@ -778,7 +775,7 @@ body[data-scene="letter"] .letter-scene {
   z-index: 12;
 }
 
-/* ambient front layer stays subtle while reading */
+
 .ambient--front {
   transition: opacity 700ms var(--ease-soft);
 }
@@ -787,7 +784,7 @@ body[data-scene="letter"] .ambient--front {
   opacity: 0;
 }
 
-/* ---------- falling stars + sky sparkles ---------- */
+
 
 .sky {
   position: absolute;
@@ -798,18 +795,12 @@ body[data-scene="letter"] .ambient--front {
   border-radius: 2px;
 }
 
-/* when the paper leaves too little open margin, stars glide in front of it instead */
+
 .sky.is-front {
   z-index: 3;
 }
 
-/* ---------- three photos as the letter's backdrop ----------
 
-   Wide screens (1200px+): soft-faded photos sit in the margins beside the
-   paper, clear of the letter paper so nothing is covered.
-   Narrower screens (see responsive below): they become faint photo memories
-   inside the letter paper instead.
-   Files: assets/surat1.*, assets/surat2.*, assets/surat3.* */
 
 .letter-bg {
   display: none;
@@ -845,7 +836,7 @@ body[data-scene="letter"] .ambient--front {
   filter: saturate(0.78) sepia(0.14) brightness(1.05) contrast(0.95);
 }
 
-/* rosy wash so they melt into the page */
+
 .letter-bg__photo::after {
   content: "";
   position: absolute;
@@ -883,7 +874,7 @@ body[data-scene="letter"] .letter-bg__photo.is-ready {
   right: calc(50% + 339px + var(--photo-gap));
 }
 
-/* sits in the right margin, clear of the letter paper */
+
 .letter-bg__photo--2 {
   --rot: 4.5deg;
   --photo-op: 0.54;
@@ -951,7 +942,7 @@ body[data-scene="letter"] .letter-bg__photo.is-ready {
   background: radial-gradient(circle, #fffef9 0%, #ffe7ad 28%, rgba(240, 190, 110, 0.6) 50%, rgba(240, 190, 110, 0) 72%);
 }
 
-/* ---------- orbiting, spinning flowers ---------- */
+
 
 .letter-wrap {
   position: relative;
@@ -969,7 +960,7 @@ body[data-scene="letter"] .letter-bg__photo.is-ready {
   z-index: 1;
 }
 
-/* on phones the blossom rings drift in front, grazing the edges of the paper */
+
 @media (max-width: 680px) {
   .orbit {
     z-index: 3;
@@ -1006,7 +997,7 @@ body[data-scene="letter"] .letter-bg__photo.is-ready {
   }
 }
 
-/* ---------- the letter ---------- */
+
 
 .letter {
   position: relative;
@@ -1054,7 +1045,7 @@ body[data-scene="letter"] .letter-bg__photo.is-ready {
   z-index: 1;
 }
 
-/* faint photo memories inside the paper (always shown now) */
+
 .letter > .letter-memories {
   display: block;
   position: absolute;
@@ -1201,7 +1192,7 @@ body[data-scene="letter"] .letter-memory.is-ready {
   color: #74182f;
 }
 
-/* the heart of the letter, set apart in the script face */
+
 .letter-body .letter-emphasis {
   display: block;
   margin: 0.12em 0 0.34em;
@@ -1337,7 +1328,7 @@ body[data-scene="letter"] .letter-memory.is-ready {
   filter: drop-shadow(0 1.5px 1px rgba(66, 10, 25, 0.55));
 }
 
-/* staggered entrance of the letter's contents */
+
 body[data-scene="letter"] .letter-head,
 body[data-scene="letter"] .letter-body p,
 body[data-scene="letter"] .letter-foot,
@@ -1450,7 +1441,7 @@ body[data-scene="letter"] .back-btn {
   outline-offset: 3px;
 }
 
-/* ---------- footer ---------- */
+
 
 .footer {
   display: flex;
@@ -1479,7 +1470,7 @@ body[data-scene="letter"] .back-btn {
   height: 10px;
 }
 
-/* ---------- particles / fx ---------- */
+
 
 .fx-layer {
   position: fixed;
@@ -1511,7 +1502,7 @@ body[data-scene="letter"] .back-btn {
   overflow: visible;
 }
 
-/* ---------- entrance choreography ---------- */
+
 
 @keyframes riseIn {
   from {
@@ -1573,10 +1564,9 @@ body[data-scene="letter"] .back-btn {
   animation-duration: 700ms;
 }
 
-/* ---------- responsive ---------- */
 
-/* below this width there is no room beside the paper, so the three letter
-   photos become faint memories printed inside the paper */
+
+
 
 @keyframes memoryIn {
   from {
@@ -1624,8 +1614,7 @@ body[data-scene="letter"] .back-btn {
     inset: 4px;
   }
 
-  /* on phones the music toggle becomes a small round button at the right
-     of the top bar, so it never collides with the centered brand */
+  
   .topbar .music-btn {
     width: 34px;
     height: 34px;
@@ -1634,7 +1623,7 @@ body[data-scene="letter"] .back-btn {
     gap: 0;
   }
 
-  /* invisible 44px touch target around the small round toggle */
+  
   .topbar .music-btn::after {
     content: "";
     position: absolute;
@@ -1663,8 +1652,7 @@ body[data-scene="letter"] .back-btn {
     font-size: clamp(3.2rem, 14vw, 4.6rem);
   }
 
-  /* small screens: the two photos peek out either side of the heart,
-     square-cropped to sit level with the button and clear the hint text */
+  
   .heart-photo {
     --photo-w: 50vw;
     --photo-ratio: 1 / 1;
@@ -1989,7 +1977,7 @@ body[data-scene="letter"] .back-btn {
   }
 }
 
-/* ---------- reduced motion ---------- */
+
 
 @media (prefers-reduced-motion: reduce) {
   .topbar,

@@ -1,7 +1,7 @@
 (() => {
   'use strict';
 
-  /* ---------- helpers ---------- */
+  
   const svgNS = 'http://www.w3.org/2000/svg';
   const rand = (min, max) => Math.random() * (max - min) + min;
   const pick = (arr) => arr[Math.floor(Math.random() * arr.length)];
@@ -41,7 +41,7 @@
     };
   }
 
-  /* ---------- palette ---------- */
+  
   const PETAL_COLORS = ['#e8899a', '#f2b3be', '#d9647c', '#f8d4d2', '#c94563', '#f4c7c0'];
   const HEART_COLORS = ['#d63f5c', '#e5657d', '#b02444', '#f19aa7', '#c39b5c', '#e8c07d'];
   const BLOSSOM_COLORS = ['#fff8f2', '#fbe7e4', '#f3cfd2', '#f9e0d3'];
@@ -50,7 +50,7 @@
   const LEAF_COLORS = ['#9aab8e', '#b3c0a4', '#84977c'];
   const STAR_COLORS = ['#d9b26d', '#e6c68b', '#c9a2a6', '#e8b7a6'];
 
-  /* ---------- particle catalogue ---------- */
+  
   const BURST_TYPES = [
     { id: 'sym-petal', weight: 24, colors: PETAL_COLORS, size: [17, 32], spin: 540, grav: [90, 230], dur: [1500, 2400] },
     { id: 'sym-heart', weight: 21, colors: HEART_COLORS, size: [15, 30], spin: 140, grav: [30, 140], dur: [1500, 2500] },
@@ -86,7 +86,7 @@
   ];
   const pickFrontType = weightedPicker(FRONT_TYPES);
 
-  /* ---------- elements ---------- */
+  
   const btn = document.getElementById('loveBtn');
   const heartSvg = btn.querySelector('.heart-svg');
   const hero = document.querySelector('.hero');
@@ -104,11 +104,11 @@
   const music = document.getElementById('loveMusic');
   const musicBtn = document.getElementById('musicBtn');
 
-  /* ---------- motion preference ---------- */
+  
   const motionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
   let reduceMotion = motionQuery.matches;
 
-  /* ---------- ambient drifting petals & hearts ---------- */
+  
   let ambientBuilt = false;
 
   function createFloat(layer, def, front) {
@@ -148,7 +148,7 @@
     ambientBuilt = false;
   }
 
-  /* ---------- burst particles ---------- */
+  
   let activeParticles = 0;
   const MAX_PARTICLES = 260;
   let lastShower = -Infinity;
@@ -323,7 +323,7 @@
     }
   }
 
-  /* ---------- sky: twinkling sparkles + falling stars ---------- */
+  
 
   let skyOn = false;
   let skyTimer = null;
@@ -542,7 +542,7 @@
     anim.oncancel = cleanup;
   }
 
-  /* ---------- orbiting flower rings, fitted around the letter ---------- */
+  
   const orbitDefs = [
     {
       el: orbitA,
@@ -647,12 +647,7 @@
     }
   }
 
-  /* ---------- music for the love button ----------
-
-     assets/music.mp3 (or .m4a / .ogg / .wav) starts the moment the heart is
-     pressed, loops softly while the letter is open, and stops when returning
-     to the heart. The top-bar toggle can pause/resume it. If the file is
-     missing, everything stays silent and the toggle stays hidden. */
+  
   const MUSIC_VOLUME = 0.55;
   let musicPlaying = false;
   let musicFadeTimer = 0;
@@ -699,7 +694,7 @@
       try {
         music.currentTime = 0;
       } catch (error) {
-        /* noop */
+        
       }
       return;
     }
@@ -716,7 +711,7 @@
     try {
       music.currentTime = 0;
     } catch (error) {
-      /* metadata not ready yet; playback begins at 0 anyway */
+      
     }
     music.volume = 0;
     let attempt;
@@ -749,7 +744,7 @@
       try {
         music.currentTime = 0;
       } catch (error) {
-        /* noop */
+        
       }
       return;
     }
@@ -759,7 +754,7 @@
       try {
         music.currentTime = 0;
       } catch (error) {
-        /* noop */
+        
       }
     });
   }
@@ -806,7 +801,7 @@
     if (music.readyState >= 2) revealMusicBtn();
   }
 
-  /* ---------- scene flow: hero -> letter -> hero ---------- */
+  
   let scene = 'hero';
   let transitioning = false;
   let enterTimer = null;
@@ -876,7 +871,7 @@
       try {
         anim.updatePlaybackRate(2.4);
       } catch (error) {
-        /* noop */
+        
       }
     });
     requestAnimationFrame(() => letterEl.focus({ preventScroll: true }));
@@ -929,12 +924,7 @@
     });
   });
 
-  /* ---------- photos: 2 flanking the heart, 3 beside the letter ----------
-
-     assets/foto1.* + assets/foto2.*  -> soft portraits left / right of the heart
-     assets/foto.jpg                  -> still accepted as the left landing photo
-     assets/surat1.* .. surat3.*      -> backdrop beside the paper (wide) / faint memories (narrow)
-     Each accepts .jpeg, .jpg, .png or .webp; missing files are simply skipped. */
+  
   const PHOTO_EXTS = ['jpeg', 'jpg', 'png', 'webp'];
 
   function findPhoto(names) {
@@ -997,7 +987,7 @@
     });
   }
 
-  /* ---------- init ---------- */
+  
   buildAmbient();
 
   const onMotionChange = (event) => {
