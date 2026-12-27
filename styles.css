@@ -1107,7 +1107,7 @@ body[data-scene="letter"] .letter-memory.is-ready {
   --delay: 320ms;
   --mem-op: 0.18;
   top: 34%;
-  left: -17%;
+  left: 2%;
   width: 76%;
   aspect-ratio: 1 / 1;
 }
