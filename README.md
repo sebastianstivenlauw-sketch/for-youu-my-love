@@ -18,7 +18,7 @@ Siapkan lima foto di folder `assets/` dengan nama berikut (bebas mau `.jpg`, `.j
 | `surat2.*` | Halaman surat | Bayangan samar di dalam kertas surat |
 | `surat3.*` | Halaman surat | Bayangan samar di dalam kertas surat |
 
-Kedua foto halaman depan selalu tampil bersamaan, tidak bergantian. Jarak foto dari tombol hati diatur dengan `--photo-gap` (default `clamp(4px, 0.8vw, 10px)`), sehingga foto1 dan foto2 berada sangat rapat di samping tombol hati.
+Kedua foto halaman depan selalu tampil bersamaan, tidak bergantian. Jarak foto dari tombol hati diatur dengan `--photo-gap` (default `0px`), sehingga foto1 dan foto2 berada tepat di samping tombol hati.
 
 Buka ulang halamannya setelah menaruh foto. Nama lama `foto.jpg` tetap didukung sebagai foto pertama halaman depan. Kalau hanya sebagian foto yang ada, yang tersedia tetap tampil; tanpa foto sama sekali, halaman berjalan normal dengan latar polos.
 
@@ -26,7 +26,7 @@ Buka ulang halamannya setelah menaruh foto. Nama lama `foto.jpg` tetap didukung 
 
 - **Halaman depan** — aturan `.heart-photo` dan `.heart-photo__frame` pada `styles.css`:
   - `--photo-w` — lebar tiap foto (default `clamp(220px, min(26vw, 38vh), 380px)`), dengan rasio `--photo-ratio: 4 / 5`.
-  - `--photo-gap` — jarak foto dari tombol hati (default `clamp(4px, 0.8vw, 10px)`).
+  - `--photo-gap` — jarak foto dari tombol hati (default `0px`).
   - `--photo-y` — geser naik/turun pasangan foto terhadap tombol (default `10px`).
   - `--photo-focus` — titik fokus potongan foto, misalnya `50% 32%` (bagus untuk wajah di foto potret). Bisa diatur berbeda untuk foto kanan.
   - `--photo-strength` — kepekatan foto (default `0.72`).

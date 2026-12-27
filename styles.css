@@ -520,7 +520,7 @@ body[data-scene="letter"] .music-btn:not([hidden]) {
 .heart-photo {
   --photo-w: clamp(220px, min(26vw, 38vh), 380px);
   --photo-ratio: 4 / 5;
-  --photo-gap: clamp(4px, 0.8vw, 10px);
+  --photo-gap: 0px;
   --photo-y: 10px;
   --photo-zoom: 1;
   --photo-focus: 50% 32%;
