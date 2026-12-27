@@ -1107,9 +1107,16 @@ body[data-scene="letter"] .letter-memory.is-ready {
   --delay: 320ms;
   --mem-op: 0.18;
   top: 34%;
-  left: -17%;
+  left: 50%;
   width: 76%;
   aspect-ratio: 1 / 1;
+  transform: translateX(-50%) rotate(var(--rot, 0deg));
+  -webkit-mask-image: none;
+  mask-image: none;
+}
+
+body[data-scene="letter"] .letter > .letter-memories .letter-memory--2 {
+  animation: none;
 }
 
 .letter-memory--3 {
